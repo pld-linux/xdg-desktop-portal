@@ -1,13 +1,13 @@
 Summary:	Portal frontend service to Flatpak
 Summary(pl.UTF-8):	Usługa frontendu portalu dla Flatpaka
 Name:		xdg-desktop-portal
-Version:	1.21.0
+Version:	1.22.0
 Release:	1
 License:	LGPL v2+
 Group:		Libraries
 #Source0Download: https://github.com/flatpak/xdg-desktop-portal/releases
 Source0:	https://github.com/flatpak/xdg-desktop-portal/releases/download/%{version}/%{name}-%{version}.tar.xz
-# Source0-md5:	2b6029934f350b6518e0dfb0390f1d35
+# Source0-md5:	bbb090f6cf5d19e8343b4d08f6537498
 URL:		https://github.com/flatpak/xdg-desktop-portal/
 BuildRequires:	bubblewrap
 BuildRequires:	docutils
@@ -21,7 +21,7 @@ BuildRequires:	gstreamer-plugins-base-devel >= 0.10.12
 BuildRequires:	json-glib-devel
 BuildRequires:	libfuse3-devel >= 3.10.0
 BuildRequires:	libgudev-devel
-BuildRequires:	meson >= 0.60
+BuildRequires:	meson >= 1.1
 BuildRequires:	ninja
 BuildRequires:	pipewire-devel >= 0.2.90
 BuildRequires:	pkgconfig >= 1:0.24
