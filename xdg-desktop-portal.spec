@@ -1,13 +1,13 @@
 Summary:	Portal frontend service to Flatpak
 Summary(pl.UTF-8):	Usługa frontendu portalu dla Flatpaka
 Name:		xdg-desktop-portal
-Version:	1.22.1
-Release:	2
+Version:	1.22.2
+Release:	1
 License:	LGPL v2+
 Group:		Libraries
 #Source0Download: https://github.com/flatpak/xdg-desktop-portal/releases
 Source0:	https://github.com/flatpak/xdg-desktop-portal/releases/download/%{version}/%{name}-%{version}.tar.xz
-# Source0-md5:	edfbfffe55a35920a303404b6c5d49a0
+# Source0-md5:	14ddd21a2b118037dddb68adf13fee1a
 Patch0:		allow-no-graphical-session-target.patch
 URL:		https://github.com/flatpak/xdg-desktop-portal/
 BuildRequires:	bubblewrap
@@ -20,7 +20,7 @@ BuildRequires:	glib2-devel >= 1:2.76
 BuildRequires:	glibc-headers >= 6:2.36
 BuildRequires:	gstreamer-plugins-base-devel >= 0.10.12
 BuildRequires:	json-glib-devel
-BuildRequires:	libfuse3-devel >= 3.10.0
+BuildRequires:	libfuse3-devel >= 3.16.0
 BuildRequires:	libgudev-devel
 BuildRequires:	meson >= 1.1
 BuildRequires:	ninja
@@ -40,7 +40,7 @@ Requires:	dbus
 Requires:	flatpak-libs >= 1.5.0
 Requires:	geoclue2-libs >= 2.5.2
 Requires:	glib2 >= 1:2.76
-Requires:	libfuse3 >= 3.10.0
+Requires:	libfuse3 >= 3.16.0
 Requires:	pipewire-libs >= 0.2.90
 Requires:	systemd-units
 BuildRoot:	%{tmpdir}/%{name}-%{version}-root-%(id -u -n)
